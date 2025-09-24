@@ -5,3 +5,4 @@ void MyClass::myFunc() {
 	std::println("My func called.");
 	std::string str = "Hello string.";
 }
+
